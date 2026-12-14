@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Nourelhouda Baklouti
 
-💻 **Final-year Data Engineering Student** at ENETCOM Sfax, Tunisia  
+💻 AI Engineer
 🤖 Passionate about **AI, Machine Learning, Deep Learning, NLP, and Data Engineering**  
 🌱 Continuously exploring **cutting-edge AI solutions** and open to new opportunities  
 
